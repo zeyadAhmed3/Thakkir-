@@ -1,0 +1,5 @@
+{
+  "name": "Thakkir | ذَكِّرْ",
+  "description": "A modern Islamic companion app for prayer tracking, Quran, and Qibla with a gamified experience.",
+  "requestFramePermissions": ["geolocation", "accelerometer", "gyroscope", "magnetometer"]
+}
